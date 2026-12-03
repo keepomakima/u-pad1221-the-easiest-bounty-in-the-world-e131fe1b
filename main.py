@@ -31,7 +31,8 @@ import sys
 TEXT = "sehnsucht"
 
 OUTPUT_DIR = "/output"
-ENTRY_PATH = "/output/entry.txt"
+ENTRY_FILENAME = "entry.txt"
+ENTRY_PATH = os.path.join(OUTPUT_DIR, ENTRY_FILENAME)
 
 
 def validate_entry(text: str) -> int:
