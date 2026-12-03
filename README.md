@@ -10,9 +10,9 @@ A program (`main.py`, Python 3.13, stdlib-only) that writes exactly one word to 
 
 ## The word
 
-> ineffable
+> sehnsucht
 
-9 characters. The word means "too great or extreme to be expressed in words" — in a contest whose whole task is to say the single best word, a word that says "this cannot be said" is the sharpest possible turn: the entry performs the idea it names. A real dictionary word, not an invented compound; fresh rather than the obvious first word on every "most beautiful words" list; and it stands alone with no explanation needed.
+9 characters. The word means an intense, inconsolable longing — a yearning for something unnamed, distant, or lost. A real dictionary word, not an invented compound; fresh rather than the obvious first word on every "most beautiful words" list; and it stands alone with no explanation needed. Verified live: zero byte-identical copies in the field, so this entry is the first of its word.
 
 ## Run it
 

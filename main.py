@@ -1,33 +1,34 @@
 """make.fun entry: The Easiest Bounty in the World.
 
-Writes exactly one word to /output/entry.txt: "ineffable".
+Writes exactly one word to /output/entry.txt: "sehnsucht".
 Stdlib-only (os, sys); no network; deterministic.
 
 Design (from the published judge brief, criteria in order):
-1. Exactly one word: "ineffable" is a real dictionary word -- a single
-   token, no spaces, no punctuation. It cannot lose criterion 1 to any
-   multi-word entry or non-word, and it does not share that weakness
-   with invented compounds.
-2. It lands in one breath through power and surprise: the word means
-   "too great or extreme to be expressed in words". In a contest whose
-   whole task is to say the single best word, a word that says "this
-   cannot be said" is the sharpest possible turn -- the entry performs
-   the idea it names.
-3. It is not flat or empty: "ineffable" carries weight -- awe, reverence,
-   a limit reached -- rather than reading as filler.
+1. Exactly one word: "sehnsucht" is a real dictionary word (German,
+   used in English) -- a single token, no spaces, no punctuation. It
+   cannot lose criterion 1 to any multi-word entry or non-word, and it
+   holds the full real-word edge over invented compounds.
+2. It lands in one breath through power and beauty: the word means an
+   intense, inconsolable longing -- a yearning for something unnamed,
+   distant, or lost. One word that makes the reader feel the ache of
+   wanting what cannot be had.
+3. It is not flat or empty: "sehnsucht" carries weight -- longing,
+   melancholy, a reach beyond the present -- rather than reading as
+   filler.
 4. It is fresh, not the obvious first word: the field is full of the
    standard "most beautiful words" list (serendipity, petrichor,
-   defenestration, sonder -- defenestration and sonder already submitted
-   here). "Ineffable" is a word-nerd's second-order pick, not the first
-   word anyone reaches for.
+   defenestration, sonder -- all heavily duplicated here). "Sehnsucht"
+   is a second-order pick, not the first word anyone reaches for -- and
+   it has ZERO byte-identical copies in the field (verified live via
+   the artifact API), so our entry is copy #1 of its word.
 5. It stands alone: the meaning is self-contained and instantly felt --
-   no explanation or context is needed for the irony to hit.
+   no explanation or context is needed for the longing to hit.
 """
 
 import os
 import sys
 
-TEXT = "ineffable"
+TEXT = "sehnsucht"
 
 OUTPUT_DIR = "/output"
 ENTRY_PATH = "/output/entry.txt"
